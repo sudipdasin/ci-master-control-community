@@ -1,5 +1,12 @@
 # CI Master Control — Community
 
+## Online AppVeyor bridge checkpoint — 2026-11-28
+
+Owner-device authenticated status and artifact listing passed for public SysPulse build 55182273, job x9aa28pb549q80tc. A separate Cloudflare Workers Free read-only monitor is configured with encrypted account token, hourly UTC cron and persistent logs. First scheduled cloud invocation and exact deployed code readback pending; no laptop process is needed for scheduled execution. This monitors one historical pinned build; no automatic fleet enrollment, build submission or artifact byte download. Community remains local/read-only, no private controller code or credentials shipped. See [public SysPulse setup](https://github.com/sudipdasin/SysPulse/blob/integration/alpha39/docs/ALPHA39_APPVEYOR_BUILD_SETUP.md). No paid infrastructure, TinyFish, GitHub Actions or CircleCI; keep tokens out of Git and chat.
+
+[Project-specific setup and boundaries](docs/APPVEYOR_ONBOARDING.md).
+
+
 ## AppVeyor onboarding status (28 November 2026)
 
 AppVeyor is an approved free public-repository build route; this Community repository is a rollout candidate, **not yet enrolled or built** under AppVeyor. SysPulse has a verified hosted build; see the [public setup and evidence](https://github.com/sudipdasin/SysPulse/blob/integration/alpha39/docs/ALPHA39_APPVEYOR_BUILD_SETUP.md) for the pattern. GitHub Actions and CircleCI execution are prohibited; historical release/test references are archival. The Community preview remains local/read-only; no AppVeyor API client has been shipped here, and no private controller source is included. See [provider setup boundaries](docs/APPVEYOR_ONBOARDING.md).
