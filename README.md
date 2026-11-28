@@ -1,5 +1,10 @@
 # CI Master Control — Community
 
+## AppVeyor onboarding status (28 November 2026)
+
+AppVeyor is an approved free public-repository build route; this Community repository is a rollout candidate, **not yet enrolled or built** under AppVeyor. SysPulse has a verified hosted build; see the [public setup and evidence](https://github.com/sudipdasin/SysPulse/blob/integration/alpha39/docs/ALPHA39_APPVEYOR_BUILD_SETUP.md) for the pattern. GitHub Actions and CircleCI execution are prohibited; historical release/test references are archival. The Community preview remains local/read-only; no AppVeyor API client has been shipped here, and no private controller source is included. See [provider setup boundaries](docs/APPVEYOR_ONBOARDING.md).
+
+
 [![Latest release](https://img.shields.io/badge/Download-Latest%20Release-orange)](https://github.com/sudipdasin/ci-master-control-community/releases)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
